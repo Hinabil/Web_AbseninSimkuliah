@@ -1,4 +1,4 @@
-selenium==4.0.0
+selenium==4.37.0
 Flask
 requests
 psycopg2-binary
